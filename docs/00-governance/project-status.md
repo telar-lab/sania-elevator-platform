@@ -1,14 +1,14 @@
 # Project Status
-Document ID: SAN-GOV-STATUS-001 | Version: 0.2 | As of: 2026-12-11
-Overall status: Project initiation and Discovery preparation complete; awaiting Sania's Discovery responses. Documentation continuity baseline is merged into main.
-Confidence: GitHub PR metadata confirms PR #2 merged. The main branch content is being brought into alignment with the merge record in this follow-up documentation change.
+Document ID: SAN-GOV-STATUS-001 | Version: 0.3 | As of: 2026-12-11
+Overall status: Project initiation and Discovery preparation complete; awaiting Sania's Discovery responses. Governance and handoff baseline is merged into main.
+Confidence: GitHub confirms PR #2 and PR #3 merged. Current main documentation records both outcomes.
 
 ## Current baseline
 - Repository: telar-lab/sania-elevator-platform (private)
 - Default branch: main
-- PR #2: merged successfully on 2026-12-11T15:19:45Z.
-- PR #2 merge commit: 19b043035ef1f25df5cc9862c240a19c41e9037b.
-- PR #2 head commit: eeb3561bddb1deff0c4e4c693209e8a7760f8da1.
+- Latest verified documentation commit: PR #3 merge commit c29619ab0e3b4dd3af3b3fb0e9c515ce4312375b.
+- PR #2: merged successfully on 2026-12-11T15:19:45Z; merge commit 19b043035ef1f25df5cc9862c240a19c41e9037b.
+- PR #3: merged successfully on 2026-12-11T15:22:00Z; merge commit c29619ab0e3b4dd3af3b3fb0e9c515ce4312375b.
 - Verified permissions in connected GitHub session: admin, maintain, push, pull.
 - Branch protection: main remains unprotected. Keep the repository private; do not change visibility to obtain rulesets.
 - Current workstream: Business Discovery preparation; client questionnaire response pending.
@@ -37,8 +37,9 @@ Confidence: GitHub PR metadata confirms PR #2 merged. The main branch content is
 3. KONE/Schindler benchmark, UX direction and preliminary sitemap added as Proposed Discovery inputs.
 4. Root AGENTS.md and pull request template added.
 5. PR #2 content review completed with no blocking documentation/scope findings.
-6. No automated checks were configured for PR #2 (0 check runs); content review is not code/test certification.
-7. Manual compensating workflow remains in force: feature branches, PR review before merge, and restricted direct write access to trusted maintainers.
+6. PR #3 corrected the post-merge status and event record.
+7. No automated checks were configured for PR #2 or PR #3; documentation review is not code/test certification.
+8. Manual compensating workflow remains in force: feature branches, PR review before merge, and restricted direct write access to trusted maintainers.
 
 ## Next actions
 1. Obtain the completed Persian Discovery questionnaire and any approved, relevant company materials.
