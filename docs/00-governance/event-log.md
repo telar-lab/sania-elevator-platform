@@ -19,6 +19,7 @@ Rule: Append material events. Correct mistakes with a new dated entry; do not si
 | SAN-EVT-013 | 2026-12-11 | Documentation | Added portable governance/handoff docs, benchmark, UX direction and preliminary sitemap on working branch; updated README, decision log, open questions and risk register. | Branch docs/project-knowledge-baseline; commits include daced1c, 83cb347, edb4441, d2f6769, f8bff8d, 8b88590, 3b6a895, 5f68485, 8b5bc7d, a7ec852, 4f6f911, 8f9a64d, 214d16c, 13ea18e | Completed on branch; PR pending |
 | SAN-EVT-014 | 2026-12-11 | Repository security | Branch protection is disabled on main. Rulesets API returned HTTP 403 stating upgrade to GitHub Pro or make repository public. Repository remains private; no visibility change made. | GitHub branches/main and rulesets API response | Blocked by plan/access |
 | SAN-EVT-015 | 2026-12-11 | Pull request | Opened draft PR #2 for portable documentation baseline and Discovery reference inputs. | https://github.com/telar-lab/sania-elevator-platform/pull/2 | Awaiting review |
+| SAN-EVT-016 | 2026-12-11 | Contributor workflow | Added root AGENTS.md and GitHub pull request template to make handoff rules discoverable to common coding agents and reviewers. | Branch docs/project-knowledge-baseline | Completed on branch |
 
 ## Required fields for future entries
 Unique ID; date/time with timezone when relevant; event type; description/outcome; actor only if known; evidence/reference; status; follow-up action. Link related issue, PR, commit, decision, requirement or document.
