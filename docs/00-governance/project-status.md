@@ -32,8 +32,8 @@ Confidence: Repository and branch verified in this session; historical document 
 
 ## Before client response — remaining internal work
 1. Review draft PR #2 and merge only after approval.
-2. Update README navigation and existing decision/open-question logs without losing prior records.
-3. Add benchmark, UX direction and preliminary sitemap as Proposed Discovery inputs.
+2. README navigation and existing decision/open-question logs updated without losing prior records. — Completed on PR branch.
+3. Benchmark, UX direction and preliminary sitemap added as Proposed Discovery inputs. — Completed on PR branch.
 4. Use manual PR workflow and restricted write access as compensating controls while native protection is unavailable on the current plan.
 5. Create or verify a durable GitHub issue for documentation baseline and Discovery readiness.
 6. Prepare response intake and evidence capture; do not ask client for sensitive financial data or credentials.
