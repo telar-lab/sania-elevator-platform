@@ -1,6 +1,6 @@
 # Project Status
 Document ID: SAN-GOV-STATUS-001 | Version: 0.1 | As of: 2026-12-11
-Overall status: Initiation complete; Discovery prepared; client response pending.
+Overall status: Initiation complete; Discovery prepared; client response pending; documentation continuity baseline prepared on PR branch.
 Confidence: Repository and branch verified in this session; historical document contents should be reviewed as work continues.
 
 ## Current baseline
@@ -9,7 +9,8 @@ Confidence: Repository and branch verified in this session; historical document 
 - Verified main commit before this documentation change: 60bc8674a54b0039fc9d9679d28432c0f7fa674b
 - Verified permissions in connected GitHub session: admin, maintain, push, pull.
 - Verified branch protection: main is not protected (protected=false; protection.enabled=false).
-- Working documentation branch created: docs/project-knowledge-baseline. Changes are not merged to main.
+- Working documentation branch: docs/project-knowledge-baseline.
+- Documentation baseline files and navigation are committed on the working branch; pull request is the next review gate.
 
 ## Workstream status
 | Workstream | Status | Notes |
@@ -26,14 +27,14 @@ Confidence: Repository and branch verified in this session; historical document 
 | Stack/architecture | Not selected | Architecture baseline is principles only |
 | Estimate/commercial proposal | Not approved | No fixed cost or timeline |
 | Implementation | Not started/authorized | No feature coding before scope approval |
-| Branch protection | Open | Verified currently disabled; assess Free-plan capabilities and configure what is available |
+| Branch protection | Blocked / workaround required | Main is unprotected; rulesets endpoint returned 403 with message requiring GitHub Pro or public repository. Keep repo private; do not change visibility. |
 | CI/CD/environments | Deferred | Decide after architecture and deployment needs |
 
 ## Before client response — remaining internal work
-1. Publish and review portable governance/handoff docs on this branch.
+1. Review and merge the documentation pull request after checking its diff.
 2. Update README navigation and existing decision/open-question logs without losing prior records.
 3. Add benchmark, UX direction and preliminary sitemap as Proposed Discovery inputs.
-4. Verify branch protection/ruleset options and document limitations accurately.
+4. Use manual PR workflow and restricted write access as compensating controls while native protection is unavailable on the current plan.
 5. Create or verify a durable GitHub issue for documentation baseline and Discovery readiness.
 6. Prepare response intake and evidence capture; do not ask client for sensitive financial data or credentials.
 
