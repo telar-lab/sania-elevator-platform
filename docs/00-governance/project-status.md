@@ -10,7 +10,7 @@ Confidence: Repository and branch verified in this session; historical document 
 - Verified permissions in connected GitHub session: admin, maintain, push, pull.
 - Verified branch protection: main is not protected (protected=false; protection.enabled=false).
 - Working documentation branch: docs/project-knowledge-baseline.
-- Documentation baseline files and navigation are committed on the working branch; draft PR #2 is open for review: https://github.com/telar-lab/sania-elevator-platform/pull/2.
+- Documentation baseline files and navigation are committed on the working branch; PR #2 is open and ready for review: https://github.com/telar-lab/sania-elevator-platform/pull/2.
 
 ## Workstream status
 | Workstream | Status | Notes |
@@ -31,12 +31,13 @@ Confidence: Repository and branch verified in this session; historical document 
 | CI/CD/environments | Deferred | Decide after architecture and deployment needs |
 
 ## Before client response — remaining internal work
-1. Review draft PR #2 and merge only after approval.
+1. Documentation review of PR #2 completed; PR is ready for review. Await project-owner approval before merge.
 2. README navigation and existing decision/open-question logs updated without losing prior records. — Completed on PR branch.
 3. Benchmark, UX direction and preliminary sitemap added as Proposed Discovery inputs. — Completed on PR branch.
 4. Use manual PR workflow and restricted write access as compensating controls while native protection is unavailable on the current plan.
 5. Discovery kickoff issue #1 verified open; PR #2 linked in issue comments.
 6. Prepare response intake and evidence capture; do not ask client for sensitive financial data or credentials.
+7. No automated checks are configured for the PR head commit (0 check runs); content review was completed, but no code/test certification is implied.
 
 ## After client response
 Archive received materials with appropriate access controls; review answers; extract facts, ambiguities, contradictions and assumptions; update requirements and open questions; conduct focused interviews; map real workflows and roles; validate public site, CRM and sales model; define MVP and exclusions; draft PRD and architecture; obtain client review; then estimate effort, timeline and price.
