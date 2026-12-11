@@ -1,0 +1,26 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+private/
+
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+.next/
+out/
+
+# Local/editor/OS artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
