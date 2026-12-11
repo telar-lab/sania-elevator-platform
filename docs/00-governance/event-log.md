@@ -24,3 +24,7 @@ Rule: Append material events. Correct mistakes with a new dated entry; do not si
 
 ## Required fields for future entries
 Unique ID; date/time with timezone when relevant; event type; description/outcome; actor only if known; evidence/reference; status; follow-up action. Link related issue, PR, commit, decision, requirement or document.
+
+| SAN-EVT-018 | 2026-12-11 | Review | Content review of PR #2 completed; no blocking documentation or scope findings. | PR review #6301176668 | Reviewed |
+| SAN-EVT-019 | 2026-12-11 | Pull request | PR #2 changed from Draft to Ready for review; remains open and unmerged pending project-owner approval. | https://github.com/telar-lab/sania-elevator-platform/pull/2 | Awaiting owner approval |
+| SAN-EVT-020 | 2026-12-11 | Validation | PR head commit has no configured automated checks (0 check runs); review is documentation-only and is not code/test certification. | GitHub check-runs API for 6156ebf91929293c669b905ee235dba1641c0adb | Recorded |
