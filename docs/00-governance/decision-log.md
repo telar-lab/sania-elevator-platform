@@ -45,3 +45,25 @@ Record decisions affecting scope, architecture, security, delivery, or commercia
 - Status: Proposed
 - Decision: Evaluate website, catalog, e-commerce, CRM and admin as initial candidates; determine exact boundaries and release priority through discovery.
 - Approval: Client review pending.
+
+## Additional governance decisions and constraints (2026-12-11)
+
+### SAN-DEC-007 — Repository is canonical project source of truth
+- Status: Confirmed by project owner
+- Decision: Durable project knowledge, decisions, reports, handoffs and change history must be recorded in this repository so work can continue across chats and AI assistants.
+- Rationale: Avoid dependence on individual chat context or model memory.
+
+### SAN-DEC-008 — AI handoff and documentation governance
+- Status: Proposed baseline for team adoption
+- Decision: Require startup reading, evidence classification, change logging, end-of-session handoff and no fabricated execution claims as defined in `ai-agent-handoff.md` and `documentation-policy.md`.
+- Approval: Internal adoption/review pending.
+
+### SAN-DEC-009 — Reference benchmark is not product scope
+- Status: Confirmed constraint
+- Decision: KONE and Schindler are UX/information-architecture references only. Their product/service capabilities must not be attributed to Sania.
+- Rationale: Prevent unsupported assumptions and scope drift.
+
+### SAN-DEC-010 — Branch protection unavailable through current private-repository plan/access
+- Status: Blocked — compensating process adopted
+- Decision: Main remains unprotected. GitHub Rulesets API returned HTTP 403 with the explicit message “Upgrade to GitHub Pro or make this repository public”. The repository must remain private; do not make it public to obtain rulesets. The connected integration also cannot read the legacy branch-protection endpoint (403 Resource not accessible by integration). Until plan/access changes, use feature branches, draft PRs, review before merge, and restrict direct write access to trusted maintainers.
+- Evidence: GitHub branches/main, repository rulesets endpoint and branch protection endpoint responses.

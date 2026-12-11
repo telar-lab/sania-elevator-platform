@@ -16,3 +16,18 @@ Use one row per unresolved point. Do not silently convert assumptions into requi
 | SAN-Q-010 | Are there hosting/data-location restrictions or existing assets to reuse? | Affects target infrastructure and launch | Client sponsor | Medium | TBD | TBD | Open | |
 
 Add questions as discovered. Close only when an answer and its evidence/source are recorded.
+
+## Additional Discovery questions (2026-12-11)
+
+| ID | Question / gap | Why it matters | Needed from | Priority | Status | Resolution / evidence |
+|---|---|---|---|---|---|---|
+| SAN-Q-011 | Which exact customer segments and decision-makers does Sania serve? | Navigation, messaging and CRM | Sponsor/sales | High | Open | |
+| SAN-Q-012 | For each actual product family, is the transaction direct purchase, request for quotation, consultation or project contract? | Checkout and sales workflow | Sales/product | High | Open | |
+| SAN-Q-013 | What quotation steps, approvals, revisions and validity rules are used? | CRM and workflow design | Sales | High | Open | |
+| SAN-Q-014 | Which project references can be published, and what permissions/limitations apply? | Trust content and legal clearance | Sponsor/content | Medium | Open | |
+| SAN-Q-015 | Who owns and approves website copy, technical files, images and product data? | Content operations | Sponsor/content | Medium | Open | |
+| SAN-Q-016 | Which languages and geographic markets are required at launch? | Localization and SEO | Sponsor | Medium | Open | |
+| SAN-Q-017 | What measurable outcomes define success for the first release? | Prioritization and acceptance | Sponsor | High | Open | |
+| SAN-Q-018 | Which specific user roles need access, and what actions/approvals may each perform? | RBAC and audit design | Department owners | High | Open | |
+
+Do not send every follow-up at once. Review questionnaire answers first and ask only material unanswered questions.

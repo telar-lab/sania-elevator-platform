@@ -36,3 +36,22 @@ Use Markdown. Distinguish Confirmed, Proposed, Assumption, Open Question, and Ou
 
 ## Delivery lifecycle
 Discovery → Requirements & PRD → MVP approval → Architecture & UX/UI → Implementation → QA/UAT → Production readiness → Deployment → Support.
+
+## Project continuity and AI handoff
+- [Repository-wide contributor instructions](AGENTS.md)
+- [Pull request template](.github/PULL_REQUEST_TEMPLATE.md)
+The Git repository is the canonical source of truth. Every human or AI contributor must read these first:
+- [Project Context](docs/00-governance/project-context.md)
+- [AI Agent Handoff — mandatory](docs/00-governance/ai-agent-handoff.md)
+- [Current Project Status](docs/00-governance/project-status.md)
+- [Event Log](docs/00-governance/event-log.md)
+- [Documentation Policy](docs/00-governance/documentation-policy.md)
+- [AI Change Protocol](docs/00-governance/ai-change-protocol.md)
+- [Session Handoff Checklist](docs/00-governance/session-handoff-checklist.md)
+
+## Discovery reference inputs (proposed, not approved)
+- [KONE and Schindler Reference Benchmark](docs/01-discovery/reference-benchmark.md)
+- [UX/UI Direction](docs/01-discovery/ux-ui-direction.md)
+- [Preliminary Sitemap](docs/01-discovery/preliminary-sitemap.md)
+
+All reference inputs remain Proposed until validated against Sania's actual business and approved by the client. See project status and decision log.
