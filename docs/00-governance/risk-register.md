@@ -14,3 +14,6 @@
 | SAN-R-010 | Commercial/delivery commitments made before scope is understood | Medium | High | Estimate after PRD/MVP and dependency review | Project owner | Open |
 
 Ratings are preliminary working assessments, not measured probabilities. Reassess after discovery.
+
+| SAN-R-011 | Main branch is currently unprotected, increasing risk of accidental direct changes | Medium | High | Review plan-supported rules; prefer PR-based changes and required review/checks where available; document limitations | Repository admin | Open |
+| SAN-R-012 | Project knowledge may be lost across chats/assistants if records are not updated | Medium | High | Enforce repository source of truth, event log, status and mandatory AI handoff checklist | Project lead | Mitigating |
