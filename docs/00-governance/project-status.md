@@ -1,46 +1,53 @@
 # Project Status
-Document ID: SAN-GOV-STATUS-001 | Version: 0.1 | As of: 2026-12-11
-Overall status: Initiation complete; Discovery prepared; client response pending; documentation continuity baseline prepared on PR branch.
-Confidence: Repository and branch verified in this session; historical document contents should be reviewed as work continues.
+Document ID: SAN-GOV-STATUS-001 | Version: 0.2 | As of: 2026-12-11
+Overall status: Project initiation and Discovery preparation complete; awaiting Sania's Discovery responses. Documentation continuity baseline is merged into main.
+Confidence: GitHub PR metadata confirms PR #2 merged. The main branch content is being brought into alignment with the merge record in this follow-up documentation change.
 
 ## Current baseline
 - Repository: telar-lab/sania-elevator-platform (private)
 - Default branch: main
-- Verified main commit before this documentation change: 60bc8674a54b0039fc9d9679d28432c0f7fa674b
+- PR #2: merged successfully on 2026-12-11T15:19:45Z.
+- PR #2 merge commit: 19b043035ef1f25df5cc9862c240a19c41e9037b.
+- PR #2 head commit: eeb3561bddb1deff0c4e4c693209e8a7760f8da1.
 - Verified permissions in connected GitHub session: admin, maintain, push, pull.
-- Verified branch protection: main is not protected (protected=false; protection.enabled=false).
-- Working documentation branch: docs/project-knowledge-baseline.
-- Documentation baseline files and navigation are committed on the working branch; PR #2 is open and ready for review: https://github.com/telar-lab/sania-elevator-platform/pull/2.
+- Branch protection: main remains unprotected. Keep the repository private; do not change visibility to obtain rulesets.
+- Current workstream: Business Discovery preparation; client questionnaire response pending.
 
 ## Workstream status
 | Workstream | Status | Notes |
 |---|---|---|
-| Project initiation | Reported complete | Charter and initial governance docs exist |
+| Project initiation | Complete | Charter and governance baseline are in repository |
 | Discovery questionnaire | Prepared | Persian and English versions exist |
 | Client cover message | Prepared | Persian version exists |
 | Discovery response | Pending | Awaiting client submission |
-| Reference benchmark | Draft | KONE/Schindler; patterns only |
+| Reference benchmark | Draft | KONE/Schindler are patterns only |
 | UX/UI direction | Proposed | Must be validated against Sania facts |
-| Preliminary sitemap | Proposed | Must be validated against real products/services/sales |
+| Preliminary sitemap | Proposed | Must be validated against actual products/services/sales |
 | PRD | Not started | Template exists |
 | MVP | Not approved | Discovery required |
 | Stack/architecture | Not selected | Architecture baseline is principles only |
 | Estimate/commercial proposal | Not approved | No fixed cost or timeline |
-| Implementation | Not started/authorized | No feature coding before scope approval |
-| Branch protection | Blocked / workaround required | Main is unprotected; rulesets endpoint returned 403 with message requiring GitHub Pro or public repository. Keep repo private; do not change visibility. |
+| Implementation | Not started / not authorized | No feature coding before scope approval |
+| Branch protection | Blocked / workaround active | Current plan/API access does not permit native rulesets for this private repo; manual PR workflow remains required |
 | CI/CD/environments | Deferred | Decide after architecture and deployment needs |
 
-## Before client response — remaining internal work
-1. Documentation review of PR #2 completed; PR is ready for review. Await project-owner approval before merge.
-2. README navigation and existing decision/open-question logs updated without losing prior records. — Completed on PR branch.
-3. Benchmark, UX direction and preliminary sitemap added as Proposed Discovery inputs. — Completed on PR branch.
-4. Use manual PR workflow and restricted write access as compensating controls while native protection is unavailable on the current plan.
-5. Discovery kickoff issue #1 verified open; PR #2 linked in issue comments.
-6. Prepare response intake and evidence capture; do not ask client for sensitive financial data or credentials.
-7. No automated checks are configured for the PR head commit (0 check runs); content review was completed, but no code/test certification is implied.
+## Completed internal preparation
+1. Portable project context, status, event log, documentation policy, AI handoff/change protocol and session checklist merged through PR #2.
+2. README navigation and existing decision/open-question logs updated without losing prior records.
+3. KONE/Schindler benchmark, UX direction and preliminary sitemap added as Proposed Discovery inputs.
+4. Root AGENTS.md and pull request template added.
+5. PR #2 content review completed with no blocking documentation/scope findings.
+6. No automated checks were configured for PR #2 (0 check runs); content review is not code/test certification.
+7. Manual compensating workflow remains in force: feature branches, PR review before merge, and restricted direct write access to trusted maintainers.
 
-## After client response
-Archive received materials with appropriate access controls; review answers; extract facts, ambiguities, contradictions and assumptions; update requirements and open questions; conduct focused interviews; map real workflows and roles; validate public site, CRM and sales model; define MVP and exclusions; draft PRD and architecture; obtain client review; then estimate effort, timeline and price.
+## Next actions
+1. Obtain the completed Persian Discovery questionnaire and any approved, relevant company materials.
+2. Review responses and materials; classify facts, ambiguities, contradictions, assumptions and unanswered items.
+3. Update requirements register and open questions with evidence/source.
+4. Conduct focused interviews with sales and product/technical process owners where answers are insufficient.
+5. Map actual business processes, customer journeys, user roles and approval boundaries.
+6. Define MVP and exclusions; prepare PRD and architecture for review.
+7. Obtain client approval before estimating cost/timeline or beginning feature implementation.
 
 ## Stop conditions
 Do not invent Sania offerings, assume direct checkout, replace financial software, request sensitive financial records/credentials, audit unrelated infrastructure, choose stack/topology prematurely, publish unapproved claims, alter Otragh, or promise scope/price/timing before approval.
