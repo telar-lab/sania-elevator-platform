@@ -45,3 +45,25 @@ Record decisions affecting scope, architecture, security, delivery, or commercia
 - Status: Proposed
 - Decision: Evaluate website, catalog, e-commerce, CRM and admin as initial candidates; determine exact boundaries and release priority through discovery.
 - Approval: Client review pending.
+
+## Additional governance decisions and constraints (2026-12-11)
+
+### SAN-DEC-007 — Repository is canonical project source of truth
+- Status: Confirmed by project owner
+- Decision: Durable project knowledge, decisions, reports, handoffs and change history must be recorded in this repository so work can continue across chats and AI assistants.
+- Rationale: Avoid dependence on individual chat context or model memory.
+
+### SAN-DEC-008 — AI handoff and documentation governance
+- Status: Proposed baseline for team adoption
+- Decision: Require startup reading, evidence classification, change logging, end-of-session handoff and no fabricated execution claims as defined in `ai-agent-handoff.md` and `documentation-policy.md`.
+- Approval: Internal adoption/review pending.
+
+### SAN-DEC-009 — Reference benchmark is not product scope
+- Status: Confirmed constraint
+- Decision: KONE and Schindler are UX/information-architecture references only. Their product/service capabilities must not be attributed to Sania.
+- Rationale: Prevent unsupported assumptions and scope drift.
+
+### SAN-DEC-010 — Branch protection requires follow-up
+- Status: Open action
+- Decision: Main branch currently reports unprotected. Evaluate available repository rules/branch protection on the current GitHub plan and configure the strongest supported safe policy.
+- Evidence: GitHub branches/main returned protected=false and protection.enabled=false.
