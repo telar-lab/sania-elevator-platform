@@ -63,7 +63,7 @@ Record decisions affecting scope, architecture, security, delivery, or commercia
 - Decision: KONE and Schindler are UX/information-architecture references only. Their product/service capabilities must not be attributed to Sania.
 - Rationale: Prevent unsupported assumptions and scope drift.
 
-### SAN-DEC-010 — Branch protection requires follow-up
-- Status: Open action
-- Decision: Main branch currently reports unprotected. Evaluate available repository rules/branch protection on the current GitHub plan and configure the strongest supported safe policy.
-- Evidence: GitHub branches/main returned protected=false and protection.enabled=false.
+### SAN-DEC-010 — Branch protection unavailable through current private-repository plan/access
+- Status: Blocked — compensating process adopted
+- Decision: Main remains unprotected. GitHub Rulesets API returned HTTP 403 with the explicit message “Upgrade to GitHub Pro or make this repository public”. The repository must remain private; do not make it public to obtain rulesets. The connected integration also cannot read the legacy branch-protection endpoint (403 Resource not accessible by integration). Until plan/access changes, use feature branches, draft PRs, review before merge, and restrict direct write access to trusted maintainers.
+- Evidence: GitHub branches/main, repository rulesets endpoint and branch protection endpoint responses.
