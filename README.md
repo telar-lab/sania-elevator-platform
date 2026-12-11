@@ -38,6 +38,8 @@ Use Markdown. Distinguish Confirmed, Proposed, Assumption, Open Question, and Ou
 Discovery → Requirements & PRD → MVP approval → Architecture & UX/UI → Implementation → QA/UAT → Production readiness → Deployment → Support.
 
 ## Project continuity and AI handoff
+- [Repository-wide contributor instructions](AGENTS.md)
+- [Pull request template](.github/PULL_REQUEST_TEMPLATE.md)
 The Git repository is the canonical source of truth. Every human or AI contributor must read these first:
 - [Project Context](docs/00-governance/project-context.md)
 - [AI Agent Handoff — mandatory](docs/00-governance/ai-agent-handoff.md)
