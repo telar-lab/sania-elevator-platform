@@ -10,7 +10,7 @@ Confidence: Repository and branch verified in this session; historical document 
 - Verified permissions in connected GitHub session: admin, maintain, push, pull.
 - Verified branch protection: main is not protected (protected=false; protection.enabled=false).
 - Working documentation branch: docs/project-knowledge-baseline.
-- Documentation baseline files and navigation are committed on the working branch; pull request is the next review gate.
+- Documentation baseline files and navigation are committed on the working branch; draft PR #2 is open for review: https://github.com/telar-lab/sania-elevator-platform/pull/2.
 
 ## Workstream status
 | Workstream | Status | Notes |
@@ -31,7 +31,7 @@ Confidence: Repository and branch verified in this session; historical document 
 | CI/CD/environments | Deferred | Decide after architecture and deployment needs |
 
 ## Before client response — remaining internal work
-1. Review and merge the documentation pull request after checking its diff.
+1. Review draft PR #2 and merge only after approval.
 2. Update README navigation and existing decision/open-question logs without losing prior records.
 3. Add benchmark, UX direction and preliminary sitemap as Proposed Discovery inputs.
 4. Use manual PR workflow and restricted write access as compensating controls while native protection is unavailable on the current plan.
