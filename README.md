@@ -1,2 +1,36 @@
-# sania-elevator-platform
-Official development repository for Sania Elevator’s digital platform, including corporate website, product catalog, e-commerce, CRM, and administration panel.
+# Sania Elevator Digital Platform
+
+Official project repository for discovery, design, development, verification, deployment, and support of Sania Elevator's digital platform.
+
+**Status:** Project Initiation & Business Discovery  
+**Owner:** Telar Otragh Lab  
+**Visibility:** Private  
+**Scope status:** Candidate capabilities only; MVP, technology, price, and timeline are pending discovery and approval.
+
+## Initial direction
+Corporate website, product catalog, e-commerce/order workflows, CRM, and administration panel. These are starting points for discovery, not a fully approved specification.
+
+## Non-negotiable discovery boundaries
+- Existing financial/accounting software is not being replaced.
+- Financial software questions are limited to product/vendor, deployment type, and documented integration options for a possible future, separately approved integration.
+- Do not request accounting reports, bank details, credentials, customer balances, transaction records, or confidential financial data.
+- Do not audit existing client infrastructure or systems. The project team proposes target infrastructure; collect only domain, organizational email, brand/content assets, and hosting/data-location restrictions.
+- Do not assume Sania offers typical industry products or services until the client confirms them.
+- No fixed price, delivery date, or implementation commitment before discovery, MVP definition, and estimation.
+
+## Start here
+- [Project Charter](docs/00-governance/project-charter.md)
+- [Discovery Plan](docs/01-discovery/discovery-plan.md)
+- [Client Questionnaire](docs/01-discovery/client-discovery-questionnaire.md)
+- [Requirements Register](docs/01-discovery/requirements-register.md)
+- [Architecture Baseline](docs/03-architecture/architecture-baseline.md)
+- [Data Handling Rules](docs/07-security/data-handling.md)
+- [Decision Log](docs/00-governance/decision-log.md)
+- [Risk Register](docs/00-governance/risk-register.md)
+- [Acceptance Framework](docs/09-delivery/acceptance-framework.md)
+
+## Documentation rules
+Use Markdown. Distinguish Confirmed, Proposed, Assumption, Open Question, and Out of Scope. Record source/evidence, owner, date, and approval for decisions and requirements. Never commit passwords, tokens, private keys, payment credentials, or confidential personal/financial records.
+
+## Delivery lifecycle
+Discovery → Requirements & PRD → MVP approval → Architecture & UX/UI → Implementation → QA/UAT → Production readiness → Deployment → Support.
