@@ -21,7 +21,9 @@ Corporate website, product catalog, e-commerce/order workflows, CRM, and adminis
 ## Start here
 - [Project Charter](docs/00-governance/project-charter.md)
 - [Discovery Plan](docs/01-discovery/discovery-plan.md)
-- [Client Questionnaire](docs/01-discovery/client-discovery-questionnaire.md)
+- [Client Questionnaire — Persian (for Sania)](docs/01-discovery/client-discovery-questionnaire.fa.md)
+- [Client Questionnaire — English](docs/01-discovery/client-discovery-questionnaire.md)
+- [Persian Cover Message](docs/01-discovery/client-cover-message.fa.md)
 - [Requirements Register](docs/01-discovery/requirements-register.md)
 - [Architecture Baseline](docs/03-architecture/architecture-baseline.md)
 - [Data Handling Rules](docs/07-security/data-handling.md)
