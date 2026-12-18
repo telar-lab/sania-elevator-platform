@@ -2,6 +2,16 @@
 
 This repository is the canonical source of truth for the Sania Elevator Digital Platform. These instructions apply to every coding agent, AI assistant and human contributor.
 
+## Mandatory read-first and autonomous execution — POL-20
+- Follow the central [POL-20](https://github.com/telar-lab/engineering-system/blob/main/docs/31-agent-operating-and-api-efficiency.md) and [agent-operating-protocol Skill](https://github.com/telar-lab/engineering-system/blob/main/skills/agent-operating-protocol/SKILL.md) before material work; central adoption PR: [engineering-system #41](https://github.com/telar-lab/engineering-system/pull/41).
+- Read relevant central standards and Skills, then this repository's README, handoff, Project Context, Project Status, decision/event/risk/change records and relevant Discovery/requirements/architecture/security/delivery docs.
+- Verify live repository, branch, Issue/PR and CI state when freshness matters; dated reports are snapshots.
+- Search current conversation and project/central records before asking the owner to repeat information. Never ask for facts already documented.
+- Execute safe, reversible work within approved project scope without routine confirmation. Do not ask whether to continue after a clear instruction or narrate tool calls.
+- Ask only for material facts that cannot be retrieved or safely inferred. Client-confirmed facts, MVP/scope approval and existing financial/infrastructure restrictions remain mandatory; POL-20 does not authorize implementation or client commitments.
+- Prefer local Git/CLI and targeted reads; avoid unnecessary API/PAT calls, duplicate full reads, purposeless polling and unbounded retries. Respect provider limits and never expose token values.
+- Report meaningful outcomes, blockers, risks and decisions concisely.
+
 ## Mandatory first steps
 1. Read `README.md`.
 2. Read `docs/00-governance/ai-agent-handoff.md`.
