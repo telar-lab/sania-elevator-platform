@@ -52,3 +52,10 @@ Confidence: GitHub confirms PR #2 and PR #3 merged. Current main documentation r
 
 ## Stop conditions
 Do not invent Sania offerings, assume direct checkout, replace financial software, request sensitive financial records/credentials, audit unrelated infrastructure, choose stack/topology prematurely, publish unapproved claims, alter Otragh, or promise scope/price/timing before approval.
+
+
+## Governance update — 2026-12-18
+
+- Central POL-20 documentation-first autonomous execution and API/token-efficiency policy is approved in the central Policy Register; central PR #41 is open pending merge and CI validation.
+- Local adoption is proposed in [PR #5](https://github.com/telar-lab/sania-elevator-platform/pull/5), updating AGENTS.md and the mandatory AI handoff.
+- Status: local adoption pending review/merge. Discovery-only scope, client approvals and all financial/infrastructure restrictions remain unchanged.

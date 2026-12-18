@@ -27,5 +27,7 @@ Rule: Append material events. Correct mistakes with a new dated entry; do not si
 | SAN-EVT-021 | 2026-12-11 | Pull request / repository | PR #2 merged successfully into main using squash. Merge commit: 19b043035ef1f25df5cc9862c240a19c41e9037b; PR head: eeb3561bddb1deff0c4e4c693209e8a7760f8da1. This entry supersedes the pre-merge status in SAN-EVT-019. | GitHub PR #2 metadata; merged_at 2026-12-11T15:19:45Z; https://github.com/telar-lab/sania-elevator-platform/pull/2 | Verified merged |
 | SAN-EVT-022 | 2026-12-11 | Documentation / pull request | PR #3 merged successfully using squash to correct project-status.md and event-log.md after PR #2. Merge commit: c29619ab0e3b4dd3af3b3fb0e9c515ce4312375b. | GitHub PR #3 metadata; merged_at 2026-12-11T15:22:00Z; https://github.com/telar-lab/sania-elevator-platform/pull/3 | Verified merged |
 
+| SAN-EVT-023 | 2026-12-18 | Governance / agent operating | Adopted central POL-20 locally in AGENTS.md and AI Agent Handoff; documentation-first startup, no-repeat questions, autonomous in-scope execution and API/token efficiency are required. | Central [PR #41](https://github.com/telar-lab/engineering-system/pull/41); local [PR #5](https://github.com/telar-lab/sania-elevator-platform/pull/5) | Pending local review/merge |
+
 ## Required fields for future entries
 Unique ID; date/time with timezone when relevant; event type; description/outcome; actor only if known; evidence/reference; status; follow-up action. Link related issue, PR, commit, decision, requirement or document.

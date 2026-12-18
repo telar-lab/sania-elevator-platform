@@ -40,7 +40,7 @@ Discovery → Requirements & PRD → MVP approval → Architecture & UX/UI → I
 ## Project continuity and AI handoff
 - [Repository-wide contributor instructions](AGENTS.md)
 - [Pull request template](.github/PULL_REQUEST_TEMPLATE.md)
-The Git repository is the canonical source of truth. Every human or AI contributor must read these first:
+The Git repository is the canonical source of truth. Every human or AI contributor must follow [central POL-20](https://github.com/telar-lab/engineering-system/blob/main/docs/31-agent-operating-and-api-efficiency.md) and its [agent-operating-protocol Skill](https://github.com/telar-lab/engineering-system/blob/main/skills/agent-operating-protocol/SKILL.md), then read these project records first:
 - [Project Context](docs/00-governance/project-context.md)
 - [AI Agent Handoff — mandatory](docs/00-governance/ai-agent-handoff.md)
 - [Current Project Status](docs/00-governance/project-status.md)
