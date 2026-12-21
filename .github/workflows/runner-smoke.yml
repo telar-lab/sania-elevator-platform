@@ -1,0 +1,50 @@
+name: Private runner smoke
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/runner-smoke.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: private-runner-smoke-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  smoke:
+    name: Verify private Linux runner
+    # Private repository-scoped Linux CI runners (MSI WSL and Mac UTM) carry these shared labels.
+    runs-on:
+      - self-hosted
+      - linux-ci
+      - sania-elevator-platform
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact commit
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Report runner identity and capacity
+        run: |
+          echo "commit=$(git rev-parse HEAD)"
+          echo "expected_commit=$GITHUB_SHA"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          echo "os=$(uname -s) kernel=$(uname -r) arch=$(uname -m)"
+          echo "user=$(id -un)"
+          echo "cpu_count=$(nproc)"
+          free -h | awk '/^Mem:/{print "memory_total=" $2}'
+          df -h . | awk 'NR==2{print "workspace_available=" $4}'
+      - name: Check available tools
+        run: |
+          git --version
+          python3 --version
+          if command -v docker >/dev/null 2>&1 && docker version >/dev/null 2>&1; then
+            echo "docker=$(docker version --format '{{.Server.Version}}')"
+          else
+            echo "docker=not-available"
+          fi
+      - name: Confirm smoke job has no application side effects
+        run: |
+          echo "This workflow verifies private runner availability only."
+          echo "It does not test application code, deploy anything, or access secrets."
