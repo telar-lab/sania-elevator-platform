@@ -24,7 +24,7 @@ REQUIRED_FILES = (
     "docs/01-discovery/open-questions.md",
 )
 
-LINK_PATTERN = re.compile(r"!?[[^]]*\]\((?:<([^>]+)>|([^\s)]+))")
+LINK_PATTERN = re.compile(r"!?\[[^\]]*\]\((?:<([^>]+)>|([^\s)]+))")
 
 
 def validate_repository(root: Path) -> list[str]:
