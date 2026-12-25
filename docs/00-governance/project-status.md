@@ -29,7 +29,7 @@ Confidence: GitHub confirms PR #2 and PR #3 merged. Current main documentation r
 | Estimate/commercial proposal | Not approved | No fixed cost or timeline |
 | Implementation | Not started / not authorized | No feature coding before scope approval |
 | Branch protection | Blocked / workaround active | Current plan/API access does not permit native rulesets for this private repo; manual PR workflow remains required |
-| CI/CD/environments | Deferred | Decide after architecture and deployment needs |
+| CI/CD/environments | Documentation CI configured | GitHub-hosted Docs Quality workflow; application CI follows only after approved stack/MVP |
 
 ## Completed internal preparation
 1. Portable project context, status, event log, documentation policy, AI handoff/change protocol and session checklist merged through PR #2.
@@ -52,3 +52,11 @@ Confidence: GitHub confirms PR #2 and PR #3 merged. Current main documentation r
 
 ## Stop conditions
 Do not invent Sania offerings, assume direct checkout, replace financial software, request sensitive financial records/credentials, audit unrelated infrastructure, choose stack/topology prematurely, publish unapproved claims, alter Otragh, or promise scope/price/timing before approval.
+
+
+## GitHub Actions execution baseline — 2026-12-25
+- GitHub Actions Documentation Quality workflow added on branch `ci/github-hosted-docs-quality-2026-12-25`; it runs on GitHub-hosted `ubuntu-24.04`, read-only permissions, narrow documentation paths and a five-minute timeout.
+- Added a repository Markdown validator for required governance files, UTF-8 encoding and local links, plus unit tests.
+- No application build/test workflow is appropriate yet because the technology stack and MVP are not approved and feature implementation is not authorized.
+- Repository remains Private because it contains client-confidential discovery context. No visibility change was made. GitHub-hosted Actions remains the only permitted execution platform; private-repository usage must stay within the current included allowance, with no paid plan or self-hosted workaround.
+- No local runner, workstation, UTM/WSL or local database task remains in this project plan.
