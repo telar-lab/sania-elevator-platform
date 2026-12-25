@@ -1,12 +1,12 @@
 # Project Status
-Document ID: SAN-GOV-STATUS-001 | Version: 0.3 | As of: 2026-12-11
+Document ID: SAN-GOV-STATUS-001 | Version: 0.4 | As of: 2026-12-25
 Overall status: Project initiation and Discovery preparation complete; awaiting Sania's Discovery responses. Governance and handoff baseline is merged into main.
 Confidence: GitHub confirms PR #2 and PR #3 merged. Current main documentation records both outcomes.
 
 ## Current baseline
 - Repository: telar-lab/sania-elevator-platform (private)
 - Default branch: main
-- Latest verified documentation commit: PR #3 merge commit c29619ab0e3b4dd3af3b3fb0e9c515ce4312375b.
+- Latest verified documentation commit: PR #7 merge commit 2fcfd47930459643f8fd0635ca49464d70dd03f0.
 - PR #2: merged successfully on 2026-12-11T15:19:45Z; merge commit 19b043035ef1f25df5cc9862c240a19c41e9037b.
 - PR #3: merged successfully on 2026-12-11T15:22:00Z; merge commit c29619ab0e3b4dd3af3b3fb0e9c515ce4312375b.
 - Verified permissions in connected GitHub session: admin, maintain, push, pull.
@@ -29,7 +29,7 @@ Confidence: GitHub confirms PR #2 and PR #3 merged. Current main documentation r
 | Estimate/commercial proposal | Not approved | No fixed cost or timeline |
 | Implementation | Not started / not authorized | No feature coding before scope approval |
 | Branch protection | Blocked / workaround active | Current plan/API access does not permit native rulesets for this private repo; manual PR workflow remains required |
-| CI/CD/environments | Documentation CI configured | GitHub-hosted Docs Quality workflow; application CI follows only after approved stack/MVP |
+| CI/CD/environments | Documentation CI active | GitHub-hosted Docs Quality workflow is merged and post-merge validated; application CI follows only after approved stack/MVP |
 
 ## Completed internal preparation
 1. Portable project context, status, event log, documentation policy, AI handoff/change protocol and session checklist merged through PR #2.
@@ -38,7 +38,7 @@ Confidence: GitHub confirms PR #2 and PR #3 merged. Current main documentation r
 4. Root AGENTS.md and pull request template added.
 5. PR #2 content review completed with no blocking documentation/scope findings.
 6. PR #3 corrected the post-merge status and event record.
-7. No automated checks were configured for PR #2 or PR #3; documentation review is not code/test certification.
+7. GitHub-hosted Documentation Quality workflow is now configured and active. PR #7 head run #51782280885 and post-merge main run #51783084366 both passed; these validate documentation only, not application behavior or implementation.
 8. Manual compensating workflow remains in force: feature branches, PR review before merge, and restricted direct write access to trusted maintainers.
 
 ## Next actions
@@ -60,3 +60,12 @@ Do not invent Sania offerings, assume direct checkout, replace financial softwar
 - No application build/test workflow is appropriate yet because the technology stack and MVP are not approved and feature implementation is not authorized.
 - Repository remains Private because it contains client-confidential discovery context. No visibility change was made. GitHub-hosted Actions remains the only permitted execution platform; private-repository usage must stay within the current included allowance, with no paid plan or self-hosted workaround.
 - No local runner, workstation, UTM/WSL or local database task remains in this project plan.
+
+
+## GitHub-hosted CI adoption — 2026-12-25
+
+- PR #7 merged to main at `2fcfd47930459643f8fd0635ca49464d70dd03f0` on 2026-12-25T12:11:59Z.
+- PR-head Documentation Quality run #51782280885: SUCCESS; 3 validator unit tests and repository validation passed.
+- Post-merge main run #51783084366: SUCCESS on exact merge SHA.
+- All CI runs use GitHub-hosted `ubuntu-24.04`, read-only permissions and narrow documentation paths. No self-hosted runner, Mac/MSI/UTM/WSL/local service or external CI dependency is permitted.
+- Repository remains Private due client-confidential discovery content. No visibility change, app stack decision, MVP approval or feature implementation was made.

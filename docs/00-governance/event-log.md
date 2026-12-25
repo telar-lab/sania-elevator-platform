@@ -32,3 +32,5 @@ Unique ID; date/time with timezone when relevant; event type; description/outcom
 
 | SAN-EVT-023 | 2026-12-25 | CI / governance | Added GitHub-hosted Documentation Quality workflow on branch `ci/github-hosted-docs-quality-2026-12-25`; created Markdown validator and unit tests. | PR pending; exact-head GitHub Actions evidence to be recorded after run | In review |
 | SAN-EVT-024 | 2026-12-25 | CI / security | Adopted GitHub Actions on GitHub-hosted standard runners as the only permitted execution platform; no local/self-hosted/external CI dependencies. | Company Owner instruction; central POL-19 v1.1.0 pending merge | Adopted for project; CI PR pending |
+
+| SAN-EVT-025 | 2026-12-25 | CI / pull request | PR #7 added GitHub-hosted Documentation Quality workflow, repository validator and unit tests; merged to main. | PR #7 merge commit `2fcfd47930459643f8fd0635ca49464d70dd03f0`; PR run #51782280885 SUCCESS; post-merge run #51783084366 SUCCESS | Completed; documentation-only validation |
