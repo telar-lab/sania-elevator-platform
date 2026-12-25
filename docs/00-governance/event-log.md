@@ -29,3 +29,6 @@ Rule: Append material events. Correct mistakes with a new dated entry; do not si
 
 ## Required fields for future entries
 Unique ID; date/time with timezone when relevant; event type; description/outcome; actor only if known; evidence/reference; status; follow-up action. Link related issue, PR, commit, decision, requirement or document.
+
+| SAN-EVT-023 | 2026-12-25 | CI / governance | Added GitHub-hosted Documentation Quality workflow on branch `ci/github-hosted-docs-quality-2026-12-25`; created Markdown validator and unit tests. | PR pending; exact-head GitHub Actions evidence to be recorded after run | In review |
+| SAN-EVT-024 | 2026-12-25 | CI / security | Adopted GitHub Actions on GitHub-hosted standard runners as the only permitted execution platform; no local/self-hosted/external CI dependencies. | Company Owner instruction; central POL-19 v1.1.0 pending merge | Adopted for project; CI PR pending |

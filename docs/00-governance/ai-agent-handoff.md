@@ -36,3 +36,7 @@ Always record: verified baseline (repo/branch/commit/working tree/phase), comple
 
 ## First action for a new agent
 Verify current repository and read the mandatory documents. Current known phase is Discovery preparation, awaiting client questionnaire responses. Do not start feature implementation until requirements and MVP are validated and authorized.
+
+
+## CI execution platform — mandatory
+All project validation and future implementation checks must execute through GitHub Actions on GitHub-hosted standard runners. Do not assign any remaining task to a local machine, self-hosted runner, Mac/MSI/UTM/WSL, local database, or external CI provider. Local checks are optional convenience only; exact-head GitHub Actions evidence is authoritative. Current documentation-only workflow is `.github/workflows/docs-quality.yml`; application CI is added only after the stack and MVP are approved.

@@ -55,3 +55,7 @@ The Git repository is the canonical source of truth. Every human or AI contribut
 - [Preliminary Sitemap](docs/01-discovery/preliminary-sitemap.md)
 
 All reference inputs remain Proposed until validated against Sania's actual business and approved by the client. See project status and decision log.
+
+
+## CI execution
+All project validation runs through GitHub Actions on GitHub-hosted standard runners. The repository is intentionally kept private because it contains client-confidential discovery context; no local or self-hosted runner is permitted. The current workflow validates documentation only until the client approves the MVP and technology stack.
