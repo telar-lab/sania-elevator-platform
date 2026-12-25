@@ -30,3 +30,9 @@ This repository is the canonical source of truth for the Sania Elevator Digital 
 
 ## Completion report
 At the end of each task, report exact files changed, branch/commit/PR, validation, decisions/status, unresolved questions, blockers and next action. Use `docs/00-governance/session-handoff-checklist.md`.
+
+
+## CI execution platform
+- All validation, documentation checks, and future application tests/builds must run through GitHub Actions on GitHub-hosted standard runners.
+- No self-hosted runner, Mac/MSI/UTM/WSL, local service/database, or external CI provider may be an execution dependency.
+- Local checks are optional convenience only; exact-head GitHub Actions evidence is authoritative.
