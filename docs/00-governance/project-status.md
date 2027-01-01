@@ -5,8 +5,8 @@
 - Repository: `telar-lab/sania-elevator-platform` (Private); main HEAD after local POL-20/POL-21 adoption PR #9: `89c78f02662f07c72079a88fa0ae6de3ea0f14d8`.
 - Lifecycle: Discovery only. No PRD/MVP/stack/architecture/estimate or feature implementation has been approved.
 - Canonical Discovery Issue #1 remains OPEN; client response and authorized decision-maker confirmation are pending.
-- POL-20/POL-21 local adoption PR #9 merged; exact-head Documentation Quality #53160027750 and post-merge #53160148652 PASS.
-- ACDP-01 local adoption is proposed in PR #10; until merge, follow POL-20/POL-21 and keep WIP=1 / Discovery-only boundaries.
+- POL-20/POL-21 local adoption PR #9 merged at `89c78f02662f07c72079a88fa0ae6de3ea0f14d8`; exact-head Documentation Quality #53160027750 and post-merge #53160148652 PASS.
+- ACDP-01 local adoption is proposed in PR #10; exact-head Documentation Quality #53161878253 PASS on the prior PR head; this snapshot/heading correction requires a fresh run.
 - Company Portfolio record: https://app.notion.com/p/448b73a448ec814d89b9c01be3315fc4.
 - GitHub Project Discovery view: NOT CREATED / NOT VERIFIED; central tracker: https://github.com/telar-lab/engineering-system/issues/58.
 - No implementation task, stack, estimate, price/timeline or client commitment is authorized. Continue only safe internal Discovery work; if blocked by client input, record the dependency and wait.
@@ -71,7 +71,14 @@ Do not invent Sania offerings, assume direct checkout, replace financial softwar
 
 ## Company Project Operations — POL-21 (2027-01-01)
 
-- POL-21 v1.0.0 is effective company-wide; local adoption is proposed in [PR #9](https://github.com/telar-lab/sania-elevator-platform/pull/9).
+- POL-21 v1.0.0 is effective company-wide; local adoption [PR #9](https://github.com/telar-lab/sania-elevator-platform/pull/9) is merged and exact-head/post-merge Documentation Quality passed.
 - Company Portfolio record: https://app.notion.com/p/448b73a448ec814d89b9c01be3315fc4.
 - GitHub Discovery Project view remains NOT CREATED / NOT VERIFIED; central tracking: https://github.com/telar-lab/engineering-system/issues/58.
 - Issue #1 remains the only canonical Discovery work item; no parallel Notion task list or unapproved implementation backlog is to be created.
+
+
+## ACDP-01 — continuous Discovery adoption
+
+- Local adoption is proposed in [PR #10](https://github.com/telar-lab/sania-elevator-platform/pull/10).
+- ACDP-01 applies to the Discovery queue: continue safe internal research and documentation, re-evaluate the next Ready action after each task, and keep one active Discovery stream.
+- If the next action requires the client's response or authority confirmation, record the dependency and wait. Do not invent requirements or begin implementation.
