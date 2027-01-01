@@ -1,9 +1,6 @@
 # AI Agent Handoff — Mandatory Startup and Operating Rules
 Document ID: SAN-GOV-AI-001 | Version: 0.1 | Status: Proposed governance baseline
 
-## Company-wide operating rule — POL-20
-All assistants and contributors must follow the central [Agent Operating, Documentation-First and API Efficiency Standard](https://github.com/telar-lab/engineering-system/blob/main/docs/31-agent-operating-and-api-efficiency.md) and [agent-operating-protocol Skill](https://github.com/telar-lab/engineering-system/blob/main/skills/agent-operating-protocol/SKILL.md). Central adoption is tracked in [engineering-system PR #41](https://github.com/telar-lab/engineering-system/pull/41). Search existing conversation and records before asking the owner to repeat anything. Execute safe, reversible, in-scope work autonomously; do not pause for routine approval or narrate tool calls. Ask only for material missing facts that cannot be retrieved or safely inferred. Preserve all Sania client-approval, scope, financial-data and infrastructure boundaries. Use local Git/CLI and targeted reads where sufficient; avoid unnecessary API/PAT calls, duplicate reads, polling and unbounded retries. This local adoption is pending review/merge in [PR #5](https://github.com/telar-lab/sania-elevator-platform/pull/5); it does not imply project conformance.
-
 ## Mission
 Enable uninterrupted, auditable continuation across ChatGPT chats, other AI assistants, coding agents and tools. Project knowledge must not depend on a single conversation or model memory.
 
@@ -40,8 +37,22 @@ Always record: verified baseline (repo/branch/commit/working tree/phase), comple
 ## First action for a new agent
 Verify current repository and read the mandatory documents. Current known phase is Discovery preparation, awaiting client questionnaire responses. Do not start feature implementation until requirements and MVP are validated and authorized.
 
-## Company Project Operations — POL-21 (2027-01-01)
 
+## CI execution platform — mandatory
+All project validation and future implementation checks must execute through GitHub Actions on GitHub-hosted standard runners. Do not assign any remaining task to a local machine, self-hosted runner, Mac/MSI/UTM/WSL, local database, or external CI provider. Local checks are optional convenience only; exact-head GitHub Actions evidence is authoritative. Current documentation-only workflow is `.github/workflows/docs-quality.yml`; application CI is added only after the stack and MVP are approved.
+
+## Mandatory read-first and autonomous execution — POL-20
+- Follow central [POL-20](https://github.com/telar-lab/engineering-system/blob/main/docs/31-agent-operating-and-api-efficiency.md) and the [agent-operating-protocol Skill](https://github.com/telar-lab/engineering-system/blob/main/skills/agent-operating-protocol/SKILL.md) before material work.
+- Read relevant central standards and Skills, then this repository's README, handoff, Project Context, Project Status, decision/event/risk/change records and relevant Discovery/requirements/architecture/security/delivery docs.
+- Verify live repository, branch, Issue/PR and CI state when freshness matters; dated reports are snapshots.
+- Search current conversation and project/central records before asking the owner to repeat information. Never ask for facts already documented.
+- Execute safe, reversible work within approved project scope without routine confirmation. Ask only for material facts that cannot be retrieved or safely inferred.
+- Preserve all Sania client-approval, scope, financial-data and infrastructure boundaries; POL-20 does not authorize implementation or client commitments.
+- Prefer targeted reads and efficient API usage; avoid duplicate reads, purposeless polling and unbounded retries. Never expose token values.
+- Report meaningful outcomes, blockers, risks and decisions concisely.
+
+
+## Company Project Operations — POL-21 (2027-01-01)
 - Company standard: [POL-21 — Project Operations & Portfolio Management](https://github.com/telar-lab/engineering-system/blob/main/docs/34-project-operations-management.md).
 - Company Portfolio record: https://app.notion.com/p/448b73a448ec814d89b9c01be3315fc4.
 - GitHub Project Discovery view: NOT CREATED / NOT VERIFIED; follow central Engineering System Issue #58: https://github.com/telar-lab/engineering-system/issues/58.
