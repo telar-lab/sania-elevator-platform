@@ -31,3 +31,5 @@ Rule: Append material events. Correct mistakes with a new dated entry; do not si
 
 ## Required fields for future entries
 Unique ID; date/time with timezone when relevant; event type; description/outcome; actor only if known; evidence/reference; status; follow-up action. Link related issue, PR, commit, decision, requirement or document.
+
+| SAN-EVT-026 | 2027-01-01 | Governance / project operations | POL-21 adoption | Branch `docs/adopt-pol-20-agent-protocol`; main baseline `095e877fce5d0f673fba14cf20aa6177cf69791b` | Added POL-21 and Notion Company Portfolio navigation to root instructions, AI handoff and project status; GitHub Discovery view remains NOT CREATED / NOT VERIFIED. | Keep Discovery-only boundary and Issue #1 canonical; no feature implementation or visibility/permission change. |
