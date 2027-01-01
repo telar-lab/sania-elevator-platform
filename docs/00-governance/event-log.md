@@ -37,3 +37,5 @@ Unique ID; date/time with timezone when relevant; event type; description/outcom
 
 
 | SAN-EVT-026 | 2027-01-01 | Governance / project operations | POL-21 local adoption prepared | Branch `docs/pol21-project-operations-adoption-2027-01-01`; PR #9; base main `095e877fce5d0f673fba14cf20aa6177cf69791b` | Updated AGENTS, AI handoff, project status, README and event log to link POL-21 and Company Portfolio; GitHub Discovery view not created. | IN REVIEW; preserve Discovery-only, privacy and approval boundaries. |
+
+| SAN-EVT-027 | 2027-01-01 | Governance / continuous discovery | ACDP-01 local adoption prepared | Branch `docs/acdp-01-discovery-adoption-2027-01-01`; PR pending; base main `89c78f02662f07c72079a88fa0ae6de3ea0f14d8` | Adds continuous next-Ready Discovery selection, WIP=1, external dependency stop conditions and exact-SHA handoff; preserves Discovery-only/client-approval boundary. | IN REVIEW; exact-head Documentation Quality required. |
