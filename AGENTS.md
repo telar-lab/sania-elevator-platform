@@ -40,3 +40,14 @@ This repository is the canonical source of truth for the Sania Elevator Digital 
 
 ## Completion report
 At the end of each task, report exact files changed, branch/commit/PR, validation, decisions/status, unresolved questions, blockers and next action. Use `docs/00-governance/session-handoff-checklist.md`.
+
+## Company Project Operations — POL-21 (2027-01-01)
+
+- Company standard: [POL-21 — Project Operations & Portfolio Management](https://github.com/telar-lab/engineering-system/blob/main/docs/34-project-operations-management.md).
+- Company Portfolio record: https://app.notion.com/p/448b73a448ec814d89b9c01be3315fc4.
+- GitHub Project Discovery view: NOT CREATED / NOT VERIFIED; follow central Engineering System Issue #58: https://github.com/telar-lab/engineering-system/issues/58.
+- GitHub Issue #1 remains the canonical Discovery work item. Do not duplicate discovery tasks in Notion or create feature issues before requirements/MVP are approved.
+- Notion is a portfolio and continuity view only. GitHub Issues/PRs are the execution source of truth once work is authorized.
+- Company weekly planning and two-week Iteration Review are defaults for authorized implementation work; Discovery remains gated by client responses and scope approval, not by a fabricated sprint commitment.
+- Daily async updates should record confirmed evidence, unanswered questions, next discovery action and blockers on the canonical Issue/Discovery records.
+- Do not expose private client discovery details in public/shared Projects. Keep repository private and do not change visibility or permissions as part of this adoption.
