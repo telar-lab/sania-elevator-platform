@@ -61,3 +61,13 @@ All project validation and future implementation checks must execute through Git
 - Company weekly planning and two-week Iteration Review are defaults for authorized implementation work; Discovery remains gated by client responses and scope approval, not by a fabricated sprint commitment.
 - Daily async updates should record confirmed evidence, unanswered questions, next discovery action and blockers on the canonical Issue/Discovery records.
 - Do not expose private client discovery details in public/shared Projects. Keep repository private and do not change visibility or permissions as part of this adoption.
+
+## ACDP-01 — Autonomous Continuous Discovery and Development
+
+- Central protocol: [ACDP-01](https://github.com/telar-lab/engineering-system/blob/main/docs/35-autonomous-continuous-development.md), under [POL-20 v1.1.0](https://github.com/telar-lab/engineering-system/blob/main/docs/31-agent-operating-and-api-efficiency.md).
+- After each Discovery Issue/decision/documentation task, refresh the canonical Issue #1, open decisions, dependencies and next-Ready queue; continue the next safe internal Discovery action without asking the owner to repeat the instruction.
+- Keep one active Discovery workstream (WIP=1). Do not manufacture parallel tasks, duplicate Issue #1 or turn proposed reference inputs into approved requirements.
+- Continue only reversible internal research, requirements organization, question refinement and documentation that do not require new client facts or create commitments.
+- If the next action requires the client's response, identity/authority confirmation or approval, record the exact external dependency and stop that branch of work; do not invent answers, scope, MVP, stack, price, dates or estimates.
+- The Discovery-only boundary remains controlling: no feature implementation, code architecture, payment/integration decisions, public client claims or delivery commitments until the authorized customer approves the scope.
+- At each session boundary, record exact repository/branch/SHA, canonical Issue, decisions, unanswered questions, evidence and next safe action. Do not claim background or indefinite execution.
