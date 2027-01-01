@@ -37,10 +37,14 @@ Use Markdown. Distinguish Confirmed, Proposed, Assumption, Open Question, and Ou
 ## Delivery lifecycle
 Discovery → Requirements & PRD → MVP approval → Architecture & UX/UI → Implementation → QA/UAT → Production readiness → Deployment → Support.
 
+## Company Project Operations
+- Company Portfolio: https://app.notion.com/p/448b73a448ec814d89b9c01be3315fc4.
+- GitHub Discovery Project: NOT CREATED / NOT VERIFIED; see Engineering System Issue #58.
+
 ## Project continuity and AI handoff
 - [Repository-wide contributor instructions](AGENTS.md)
 - [Pull request template](.github/PULL_REQUEST_TEMPLATE.md)
-The Git repository is the canonical source of truth. Every human or AI contributor must follow [central POL-20](https://github.com/telar-lab/engineering-system/blob/main/docs/31-agent-operating-and-api-efficiency.md) and its [agent-operating-protocol Skill](https://github.com/telar-lab/engineering-system/blob/main/skills/agent-operating-protocol/SKILL.md), then read these project records first:
+The Git repository is the canonical source of truth. Every human or AI contributor must follow central [POL-20](https://github.com/telar-lab/engineering-system/blob/main/docs/31-agent-operating-and-api-efficiency.md) and [POL-21](https://github.com/telar-lab/engineering-system/blob/main/docs/34-project-operations-management.md), then read these project records first:
 - [Project Context](docs/00-governance/project-context.md)
 - [AI Agent Handoff — mandatory](docs/00-governance/ai-agent-handoff.md)
 - [Current Project Status](docs/00-governance/project-status.md)
@@ -55,3 +59,7 @@ The Git repository is the canonical source of truth. Every human or AI contribut
 - [Preliminary Sitemap](docs/01-discovery/preliminary-sitemap.md)
 
 All reference inputs remain Proposed until validated against Sania's actual business and approved by the client. See project status and decision log.
+
+
+## CI execution
+All project validation runs through GitHub Actions on GitHub-hosted standard runners. The repository is intentionally kept private because it contains client-confidential discovery context; no local or self-hosted runner is permitted. The current workflow validates documentation only until the client approves the MVP and technology stack.
