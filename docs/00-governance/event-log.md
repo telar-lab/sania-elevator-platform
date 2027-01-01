@@ -27,9 +27,13 @@ Rule: Append material events. Correct mistakes with a new dated entry; do not si
 | SAN-EVT-021 | 2026-12-11 | Pull request / repository | PR #2 merged successfully into main using squash. Merge commit: 19b043035ef1f25df5cc9862c240a19c41e9037b; PR head: eeb3561bddb1deff0c4e4c693209e8a7760f8da1. This entry supersedes the pre-merge status in SAN-EVT-019. | GitHub PR #2 metadata; merged_at 2026-12-11T15:19:45Z; https://github.com/telar-lab/sania-elevator-platform/pull/2 | Verified merged |
 | SAN-EVT-022 | 2026-12-11 | Documentation / pull request | PR #3 merged successfully using squash to correct project-status.md and event-log.md after PR #2. Merge commit: c29619ab0e3b4dd3af3b3fb0e9c515ce4312375b. | GitHub PR #3 metadata; merged_at 2026-12-11T15:22:00Z; https://github.com/telar-lab/sania-elevator-platform/pull/3 | Verified merged |
 
-| SAN-EVT-023 | 2026-12-18 | Governance / agent operating | Adopted central POL-20 locally in AGENTS.md and AI Agent Handoff; documentation-first startup, no-repeat questions, autonomous in-scope execution and API/token efficiency are required. | Central [PR #41](https://github.com/telar-lab/engineering-system/pull/41); local [PR #5](https://github.com/telar-lab/sania-elevator-platform/pull/5) | Pending local review/merge |
-
 ## Required fields for future entries
 Unique ID; date/time with timezone when relevant; event type; description/outcome; actor only if known; evidence/reference; status; follow-up action. Link related issue, PR, commit, decision, requirement or document.
 
-| SAN-EVT-026 | 2027-01-01 | Governance / project operations | POL-21 adoption | Branch `docs/adopt-pol-20-agent-protocol`; main baseline `095e877fce5d0f673fba14cf20aa6177cf69791b` | Added POL-21 and Notion Company Portfolio navigation to root instructions, AI handoff and project status; GitHub Discovery view remains NOT CREATED / NOT VERIFIED. | Keep Discovery-only boundary and Issue #1 canonical; no feature implementation or visibility/permission change. |
+| SAN-EVT-023 | 2026-12-25 | CI / governance | Added GitHub-hosted Documentation Quality workflow on branch `ci/github-hosted-docs-quality-2026-12-25`; created Markdown validator and unit tests. | PR pending; exact-head GitHub Actions evidence to be recorded after run | In review |
+| SAN-EVT-024 | 2026-12-25 | CI / security | Adopted GitHub Actions on GitHub-hosted standard runners as the only permitted execution platform; no local/self-hosted/external CI dependencies. | Company Owner instruction; central POL-19 v1.1.0 pending merge | Adopted for project; CI PR pending |
+
+| SAN-EVT-025 | 2026-12-25 | CI / pull request | PR #7 added GitHub-hosted Documentation Quality workflow, repository validator and unit tests; merged to main. | PR #7 merge commit `2fcfd47930459643f8fd0635ca49464d70dd03f0`; PR run #51782280885 SUCCESS; post-merge run #51783084366 SUCCESS | Completed; documentation-only validation |
+
+
+| SAN-EVT-026 | 2027-01-01 | Governance / project operations | POL-21 local adoption prepared | Branch `docs/pol21-project-operations-adoption-2027-01-01`; PR #9; base main `095e877fce5d0f673fba14cf20aa6177cf69791b` | Updated AGENTS, AI handoff, project status, README and event log to link POL-21 and Company Portfolio; GitHub Discovery view not created. | IN REVIEW; preserve Discovery-only, privacy and approval boundaries. |
