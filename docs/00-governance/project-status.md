@@ -1,3 +1,18 @@
+# Current Status Snapshot — 2027-01-01
+
+> This snapshot supersedes older dated status summaries below for current repository and project-management state. Refresh GitHub before any action.
+
+- Repository: `telar-lab/sania-elevator-platform` (Private); main HEAD: `095e877fce5d0f673fba14cf20aa6177cf69791b`.
+- Lifecycle: Discovery only. No PRD/MVP/stack/architecture/estimate or feature implementation has been approved.
+- Canonical Discovery Issue #1 remains OPEN; questionnaire response and authorized client decision-maker confirmation are pending.
+- Company standard POL-21 v1.0.0 is merged and effective: https://github.com/telar-lab/engineering-system/blob/main/docs/34-project-operations-management.md.
+- Company Portfolio record: https://app.notion.com/p/448b73a448ec814d89b9c01be3315fc4.
+- GitHub Project Discovery view: NOT CREATED / NOT VERIFIED; central adoption tracker: https://github.com/telar-lab/engineering-system/issues/58.
+- Notion is a portfolio/continuity view only; Issue #1 and the private repository remain canonical for discovery facts and requirements.
+- Do not create implementation tasks, select stack, commit to price/timeline, publish client claims, request sensitive financial records/credentials, or change repository visibility/permissions before the required Discovery and approval gates.
+
+---
+
 # Project Status
 Document ID: SAN-GOV-STATUS-001 | Version: 0.4 | As of: 2026-12-25
 Overall status: Project initiation and Discovery preparation complete; awaiting Sania's Discovery responses. Governance and handoff baseline is merged into main.
@@ -69,3 +84,11 @@ Do not invent Sania offerings, assume direct checkout, replace financial softwar
 - Post-merge main run #51783084366: SUCCESS on exact merge SHA.
 - All CI runs use GitHub-hosted `ubuntu-24.04`, read-only permissions and narrow documentation paths. No self-hosted runner, Mac/MSI/UTM/WSL/local service or external CI dependency is permitted.
 - Repository remains Private due client-confidential discovery content. No visibility change, app stack decision, MVP approval or feature implementation was made.
+
+
+## Company Project Operations — POL-21 (2027-01-01)
+
+- POL-21 v1.0.0 is effective company-wide; local adoption is proposed in [PR #9](https://github.com/telar-lab/sania-elevator-platform/pull/9).
+- Company Portfolio record: https://app.notion.com/p/448b73a448ec814d89b9c01be3315fc4.
+- GitHub Discovery Project view remains NOT CREATED / NOT VERIFIED; central tracking: https://github.com/telar-lab/engineering-system/issues/58.
+- Issue #1 remains the only canonical Discovery work item; no parallel Notion task list or unapproved implementation backlog is to be created.
