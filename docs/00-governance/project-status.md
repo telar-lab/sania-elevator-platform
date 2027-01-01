@@ -6,7 +6,7 @@
 - Lifecycle: Discovery only. No PRD/MVP/stack/architecture/estimate or feature implementation has been approved.
 - Canonical Discovery Issue #1 remains OPEN; client response and authorized decision-maker confirmation are pending.
 - POL-20/POL-21 local adoption PR #9 merged at `89c78f02662f07c72079a88fa0ae6de3ea0f14d8`; exact-head Documentation Quality #53160027750 and post-merge #53160148652 PASS.
-- ACDP-01 local adoption is proposed in PR #10; exact-head Documentation Quality #53161878253 PASS on the prior PR head; this snapshot/heading correction requires a fresh run.
+- ACDP-01 local adoption is recorded in PR #10; read its live merge state and merge SHA from GitHub. Discovery-only and client-approval boundaries remain controlling.
 - Company Portfolio record: https://app.notion.com/p/448b73a448ec814d89b9c01be3315fc4.
 - GitHub Project Discovery view: NOT CREATED / NOT VERIFIED; central tracker: https://github.com/telar-lab/engineering-system/issues/58.
 - No implementation task, stack, estimate, price/timeline or client commitment is authorized. Continue only safe internal Discovery work; if blocked by client input, record the dependency and wait.
@@ -79,6 +79,6 @@ Do not invent Sania offerings, assume direct checkout, replace financial softwar
 
 ## ACDP-01 — continuous Discovery adoption
 
-- Local adoption is proposed in [PR #10](https://github.com/telar-lab/sania-elevator-platform/pull/10).
+- Local adoption record: [PR #10](https://github.com/telar-lab/sania-elevator-platform/pull/10). The live PR state is authoritative; this reference does not imply implementation authorization.
 - ACDP-01 applies to the Discovery queue: continue safe internal research and documentation, re-evaluate the next Ready action after each task, and keep one active Discovery stream.
 - If the next action requires the client's response or authority confirmation, record the dependency and wait. Do not invent requirements or begin implementation.
